@@ -1,2 +1,15 @@
 # mcp-calculator
-This is the repo name that appears in your GitHub URL
+```
+{
+  "mcpServers": {
+    "calculator-server": {
+      "command": "uvx",
+      "args": [
+        "--from",
+        "git+https://github.com/sanketmote05/mcp-calculator@main",
+        "calculator-server"
+      ]
+    }
+  }
+}
+```
