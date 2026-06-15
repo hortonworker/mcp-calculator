@@ -6,7 +6,7 @@
       "command": "uvx",
       "args": [
         "--from",
-        "git+https://github.com/sanketmote05/mcp-calculator@main",
+        "git+https://github.com/hortonworker/mcp-calculator@main",
         "calculator-server"
       ]
     }
